@@ -1,0 +1,6 @@
+reports/
+*.csv
+*.jtl
+apache-jmeter-*/
+.DS_Store
+__pycache__/
